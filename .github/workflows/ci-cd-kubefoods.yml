@@ -82,3 +82,4 @@ jobs:
         run: |
           echo "Health check failed, doing rollback"
           kubectl rollout undo deployment/kubefoods-backend
+
